@@ -43,6 +43,14 @@ addButton.addEventListener("click", function() {
 //    everyone gives once and receives once.
 //    (The shuffle code in the assignment can help.)
 
+function generatedMatches() {
+    let shuffled = [...names];
+
+    for (let i = shuffled.length - 1; i>0; i--) {
+        let j = Math.floor(Math.random() * (i + 1));
+    }
+}
+
 // 3. Send to the sheet with fetch() POST
 //    { "pairs": [ { "giver": "Ana", "receiver": "Ben" } ],
 //      "rules": { "budget": "...", "date": "...", "time": "...", "location": "..." } }
