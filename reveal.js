@@ -3,7 +3,7 @@
 // Same /exec web address as script.js.
 // =============================================================
 
-const API = "https://script.google.com/macros/s/AKfycbwXnrf1agouvEz4vsNn-EXuc-EJGaTBLyEutOqijU_oWrKzAsMK-zM843kHHZ_90UGTbw/exec";
+const API = "https://script.google.com/macros/s/AKfycbypv3gKi1fSHmqn4ojPp5h-cRQ5GLq9dmwEsjji8SH-AQjQZfIF8yywnB50IiLJcUVYvg/exec";
 
 // 1. Form submit: stop the reload, read the name.
 
